@@ -322,7 +322,6 @@ export default function App({client, consentConfig}: AppProps) {
 			setApproval(null);
 			setConsentCreating(false);
 			setBusy(true);
-			setTools([]);
 
 			try {
 				const stream = client.sendApproval(threadIdRef.current ?? '', data);
